@@ -36,7 +36,7 @@
         "pack:test": "node scripts/pack-test-release.ts"
     },
     "dependencies": {
-        "undici": "8.12.4"
+        "undici": "8.13.1"
     },
     "devDependencies": {
         "@agentclientprotocol/sdk": "catalog:",

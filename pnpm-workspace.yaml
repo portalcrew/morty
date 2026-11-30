@@ -23,32 +23,32 @@ overrides:
 catalog:
   "@scure/base": 2.4.0
   "@agentclientprotocol/sdk": 2.7.0
-  "@biomejs/biome": 2.6.7
+  "@biomejs/biome": 2.6.9
   "@cloudflare/vite-plugin": 1.69.1
   "@playwright/test": 1.65.1
-  "@sentry/react": ^11.12.0
-  "@sentry/vite-plugin": ^11.12.0
+  "@sentry/react": ^11.19.0
+  "@sentry/vite-plugin": ^11.19.0
   "@tailwindcss/vite": ^4.3.5
   "@tanstack/react-router": 1.170.46
-  "@types/node": ^24.19.2
+  "@types/node": ^24.19.4
   "@types/pngjs": ^6.0.5
   "@types/qrcode": ^1.5.6
-  "@types/react": 19.3.0
+  "@types/react": 19.3.3
   "@types/react-dom": 19.3.0
   "@vitejs/plugin-react": ^6.3.0
   "@valibot/to-json-schema": 1.8.0
   clsx: ^2.1.1
-  dependency-cruiser: 18.7.2
+  dependency-cruiser: 18.9.0
   drizzle-kit: 0.31.11
   drizzle-orm: ^0.45.4
   esbuild: 0.28.2
   happy-dom: 21.0.4
-  hono: ^4.13.18
+  hono: ^4.13.23
   jsqr: ^1.4.0
   katex: 0.19.1
-  knip: ^6.45.1
-  lucide-react: 1.73.0
-  marked: 18.2.0
+  knip: ^6.48.0
+  lucide-react: 1.81.0
+  marked: 18.3.0
   miniflare: 5.20261023.1-beta
   pino: ^10.4.0
   playwright-core: ^1.65.1
@@ -59,18 +59,18 @@ catalog:
   react-dom: 19.3.1
   simple-git-hooks: ^2.13.1
   shiki: 4.6.0
-  streamdown: 2.7.1
-  tailwind-merge: ^3.7.0
+  streamdown: 2.8.1
+  tailwind-merge: ^3.7.1
   tailwindcss: 4.3.5
   typescript: ^7.0.2
   valibot: 1.5.0
-  vite: 8.3.8
-  vitest: ^5.1.0
+  vite: 8.4.0
+  vitest: ^5.1.2
   wrangler: 4.162.0
   zustand: 5.1.0
-  "@streamdown/mermaid": 1.0.3
-  "@streamdown/math": 1.0.3
-  dompurify: 3.4.18
+  "@streamdown/mermaid": 1.0.4
+  "@streamdown/math": 1.0.4
+  dompurify: 3.5.0
 packageExtensions:
   dependency-cruiser@18:
     dependencies:
