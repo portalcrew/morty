@@ -70,7 +70,7 @@ catalog:
   zustand: 5.1.0
   "@streamdown/mermaid": 1.0.3
   "@streamdown/math": 1.0.3
-  dompurify: 3.4.18
+  dompurify: 3.5.0
 packageExtensions:
   dependency-cruiser@18:
     dependencies:
