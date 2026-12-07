@@ -36,7 +36,7 @@
         "pack:test": "node scripts/pack-test-release.ts"
     },
     "dependencies": {
-        "undici": "8.12.4"
+        "undici": "8.14.0"
     },
     "devDependencies": {
         "@agentclientprotocol/sdk": "catalog:",
@@ -53,7 +53,7 @@
         "esbuild": "catalog:",
         "semver": "^7.8.6",
         "valibot": "catalog:",
-        "ws": "^8.23.0",
+        "ws": "^8.23.1",
         "zod": "^4.6.7",
         "jsqr": "catalog:",
         "pngjs": "catalog:",

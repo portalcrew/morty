@@ -21,6 +21,6 @@
         "miniflare": "catalog:",
         "valibot": "catalog:",
         "wrangler": "catalog:",
-        "ws": "^8.23.0"
+        "ws": "^8.23.1"
     }
 }
